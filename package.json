@@ -1,0 +1,26 @@
+{
+  "name": "roboz-agent",
+  "version": "1.0.0",
+  "description": "Chrome Extension + Local Agent for AI-assisted robotics coding",
+  "private": true,
+  "workspaces": [
+    "extension",
+    "agent"
+  ],
+  "scripts": {
+    "dev:extension": "npm run dev -w extension",
+    "dev:agent": "npm run dev -w agent",
+    "build:extension": "npm run build -w extension",
+    "build:agent": "npm run build -w agent",
+    "build": "npm run build:agent && npm run build:extension",
+    "lint:extension": "npm run lint -w extension",
+    "lint:agent": "npm run lint -w agent",
+    "format:extension": "npm run format -w extension"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
